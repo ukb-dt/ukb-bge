@@ -283,7 +283,7 @@ This places the Gripper at a perfect foundational spot, preceding time-dependent
 
 * **Calibrator ($E, x$):** Raw potential. (Substrate)
    * **Gripper ($\nabla E$):** Inherent local force/pressure. (**Raw Will**)
-* **Instigator ($E(t | x) + \epsilon$):** Time-based frame and bias. (Conditioning)
+* **Instigator ($E(t \| x) + \epsilon$):** Time-based frame and bias. (Conditioning)
    * **Analyst ($\frac{\partial E_x}{\partial x}$):** Interrogates the frame's sensitivity. (Skepticism)
 * **Attractor ($\frac{dE_x}{dt}$):** Commitment to a direction. (Vector/Epigram)
 * **Governor ($\pm \sqrt{\frac{d^2 E_x}{dt^2}}$):** Controls acceleration/deceleration. (Valuation/Religion)
