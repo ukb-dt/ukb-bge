@@ -43,7 +43,7 @@ Here is the complete being, from foundation to capstone:
 
 2.  **⚖️ The Calibrator (E, x): The Raw Substrate.** The un-interpreted quantities of the world—energy, mass, information. The "given" before any lens is applied. This is Nietzsche's world before the philosopher's prejudice, a chaos of sensations waiting to be shaped.
 
-3.  **🎭 The Instigator (E(t\|x) + ε): The Framing Bias.** Time and context enter, selecting a frame. The tiny `ε` is the spark of irrationality, the "prejudice of philosophers," the thumb on the scale. This is where the Apollonian (structure) first dances with the Dionysian (the jitter).
+3.  **🎭 The Instigator (E(t \|x) + ε): The Framing Bias.** Time and context enter, selecting a frame. The tiny `ε` is the spark of irrationality, the "prejudice of philosophers," the thumb on the scale. This is where the Apollonian (structure) first dances with the Dionysian (the jitter).
 
 4.  **🔍 The Analyst (∂Eₓ/∂x): The Diagnostic Scalpel.** The mind stops and interrogates the frame itself. "What if I change this variable?" It is the spirit of *Beyond Good and Evil*—relentless genealogy, isolating the levers of value, exposing fragility.
 
